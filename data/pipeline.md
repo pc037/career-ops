@@ -1658,3 +1658,6 @@
 - [ ] https://job-boards.greenhouse.io/yipitdatajobs/jobs/7722317 | YipitData | Product Manager, AI [unconfirmed batch mode]
 - [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4651950005 | Glean | Forward Deployed Product Manager [unconfirmed batch mode]
 - [ ] https://job-boards.greenhouse.io/honeycomb/jobs/5147759008 | Honeycomb | Staff Product Manager, AI Team [unconfirmed batch mode]
+- [ ] https://jobs.lever.co/jobgether/b53f73e5-6310-47dc-8057-5d1e2a7617e7 | Jobgether | Forward Deployed Engineer [unconfirmed - WebFetch blocked]
+- [ ] https://jobs.lever.co/ro/81dd41da-ba24-435b-83c4-bd19a312744b | Ro | Senior AI Engineer [unconfirmed - WebFetch blocked]
+- [ ] https://jobs.lever.co/QuantumWorkplace/5c9e94ef-d585-46f5-859d-ea7b01debe34 | QuantumWorkplace | Senior Software Developer, AI [unconfirmed - WebFetch blocked]
