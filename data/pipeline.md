@@ -1,6 +1,13 @@
 # Pipeline — Pending Evaluations
 
 ## Pendientes
+- [ ] https://jobs.ashbyhq.com/cohere/b0bcef37-1d20-414f-aade-c54942d63df9 | Cohere | Forward Deployed Engineer, Agentic Platform [unconfirmed batch mode]
+- [ ] https://jobs.ashbyhq.com/mimica/ea843bd2-9fc2-4693-97f5-16a26793979b | Mimica | Lead/Staff Product Manager (AI Automation) [unconfirmed batch mode]
+- [ ] https://jobs.ashbyhq.com/headway/61d675b9-b127-4aae-a615-1dea90bc9a40 | Headway | Senior Applied AI Engineer, AI Platform [unconfirmed batch mode]
+- [ ] https://jobs.ashbyhq.com/dave/23c59358-e8c2-423c-a90c-ada119650dcc | Dave | Staff AI Acceleration Engineer [unconfirmed batch mode]
+- [ ] https://job-boards.greenhouse.io/natera/jobs/5766365004 | Natera | Sr. Forward Deployed AI Solutions Engineer [unconfirmed batch mode]
+- [ ] https://job-boards.greenhouse.io/natera/jobs/6115022004 | Natera | Forward Deployed AI Solutions Engineer [unconfirmed batch mode]
+- [ ] https://job-boards.greenhouse.io/talkdesk2/jobs/8314338 | Talkdesk | Forward Deployed AI Engineer [unconfirmed batch mode]
 - [ ] https://job-boards.greenhouse.io/webflow/jobs/7066969 | Webflow | Senior Business Systems Analyst (AI/Automation) [unconfirmed batch mode]
 - [ ] https://job-boards.greenhouse.io/webflow/jobs/7376923 | Webflow | Senior Business Systems Analyst (GTM/Automation) [unconfirmed batch mode]
 - [ ] https://jobs.lever.co/hive/55154d4d-bd3e-4f83-9ec3-982da1e8da42 | Hive | Forward Deployed Software Engineer [unconfirmed batch mode]
