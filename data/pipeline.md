@@ -1668,3 +1668,6 @@
 - [ ] https://jobs.lever.co/jobgether/b53f73e5-6310-47dc-8057-5d1e2a7617e7 | Jobgether | Forward Deployed Engineer [unconfirmed - WebFetch blocked]
 - [ ] https://jobs.lever.co/ro/81dd41da-ba24-435b-83c4-bd19a312744b | Ro | Senior AI Engineer [unconfirmed - WebFetch blocked]
 - [ ] https://jobs.lever.co/QuantumWorkplace/5c9e94ef-d585-46f5-859d-ea7b01debe34 | QuantumWorkplace | Senior Software Developer, AI [unconfirmed - WebFetch blocked]
+- [ ] https://job-boards.greenhouse.io/cresta/jobs/4523213008 | Cresta | Solutions Engineer (Conversational AI) [unconfirmed - WebFetch blocked]
+- [ ] https://apply.workable.com/remotepass/j/2128DE7700 | RemotePass | Product Manager - AI [unconfirmed - WebFetch blocked]
+- [ ] https://jobs.lever.co/jobgether/444d4da4-0ef3-48da-904d-8f03c74ae15f | Jobgether | Senior Systems Engineer / Solutions Architect [unconfirmed - WebFetch blocked]
