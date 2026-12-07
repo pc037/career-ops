@@ -1684,3 +1684,6 @@
 - [ ] https://jobs.ashbyhq.com/procurify/5f6c4353-73aa-4e0a-a2e9-eeaa7a806a1c | Procurify | Engineering Manager, AI Engineering [unconfirmed batch mode]
 - [ ] https://jobs.ashbyhq.com/rula/5a94baa3-348b-486b-a5f3-921307e746e2 | Rula | Engineering Manager - AI/ML [unconfirmed batch mode]
 - [ ] https://jobs.ashbyhq.com/tribe-ai/04b8d32c-49dd-4af0-9bcc-75fc96b16917 | Tribe AI | Forward Deployed AI Architect [unconfirmed batch mode]
+
+- [ ] https://job-boards.greenhouse.io/greenhouse/jobs/7662166 | Greenhouse | Principal Product Manager AI [unconfirmed batch mode]
+- [ ] https://job-boards.greenhouse.io/productboard/jobs/7949215002 | Productboard | Senior Product Manager AI [unconfirmed batch mode]
