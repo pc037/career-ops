@@ -1687,3 +1687,10 @@
 
 - [ ] https://job-boards.greenhouse.io/greenhouse/jobs/7662166 | Greenhouse | Principal Product Manager AI [unconfirmed batch mode]
 - [ ] https://job-boards.greenhouse.io/productboard/jobs/7949215002 | Productboard | Senior Product Manager AI [unconfirmed batch mode]
+- [ ] https://www.ycombinator.com/companies/justai/jobs/lvEg20g-forward-deployed-gtm-engineer | JustAI | Forward Deployed GTM Engineer [unconfirmed]
+- [ ] https://www.ycombinator.com/companies/infer/jobs/zrZchOv-forward-deployed-engineer | Infer | Forward Deployed Engineer [unconfirmed]
+- [ ] https://job-boards.greenhouse.io/wizardcommerce/jobs/5837279004 | Wizard Commerce | Senior ML Ops Engineer [unconfirmed]
+- [ ] https://job-boards.greenhouse.io/circleso/jobs/5102925008 | Circle | AI Platform Engineer, Applied AI [unconfirmed]
+- [ ] https://job-boards.greenhouse.io/snorkelai/jobs/4962037004 | Snorkel AI | Software Engineer, AI Platform [unconfirmed]
+- [ ] https://job-boards.greenhouse.io/snorkelai/jobs/5475921004 | Snorkel AI | Senior Software Engineer, AI Platform [unconfirmed]
+- [ ] https://job-boards.greenhouse.io/togetherai/jobs/4658899007 | Together AI | MLOps Engineer [unconfirmed]
