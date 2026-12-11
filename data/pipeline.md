@@ -1715,3 +1715,15 @@
 - [ ] https://remotive.com/remote/jobs/ai-ml/ai-engineer-3877979 | Netguru | AI Engineer [unconfirmed]
 - [ ] https://remotive.com/remote/jobs/software-development/senior-solutions-engineer-4649820 | Squirro | Senior Solutions Engineer [unconfirmed]
 - [ ] https://himalayas.app/companies/unframe/jobs/solution-engineer-emea | Unframe | Solution Engineer EMEA [unconfirmed]
+- [ ] https://job-boards.greenhouse.io/manifoldai/jobs/6750763003 | Manifold AI | Senior Forward Deployed Engineer
+- [ ] https://job-boards.greenhouse.io/manifoldai/jobs/7775383003 | Manifold AI | Senior Forward Deployed Engineer (Life Sciences)
+- [ ] https://jobs.lever.co/jobgether/120fdbbd-8f5a-40e9-8795-578ef1c93e4f | Jobgether | AI Engineer (Remote, Germany)
+- [ ] https://jobs.lever.co/jobgether/ed1a44df-9c59-442a-bb0f-e0f97d57f04b | Jobgether | AI Engineer (Remote, International)
+- [ ] https://jobs.lever.co/jobgether/6424a639-6bf5-4d4e-b072-c8f60bbc4b82 | Jobgether | AI Engineer (Remote, International)
+- [ ] https://jobs.lever.co/jobgether/b60ef690-4d74-4680-bb5e-16395f8e0462 | Jobgether | AI Engineer
+- [ ] https://jobs.lever.co/quantco-/67757fe8-3582-4bdd-aa7d-98fa490bde84 | QuantCo | AI Engineer (Europe)
+- [ ] https://jobs.lever.co/jobgether/64cd7652-6a54-4ce1-8ada-7c228f1b8e9e | Jobgether | AI Engineer Sr.
+- [ ] https://remotive.com/remote/jobs/software-development/forward-deployed-engineer-4748787 | Poka EU | Forward Deployed Engineer [unconfirmed]
+- [ ] https://remotive.com/remote/jobs/all-others/solutions-architect-6016686 | Squirro | Solutions Architect [unconfirmed]
+- [ ] https://remotive.com/remote/jobs/ai-ml/senior-ai-engineer-4321124 | PulseRise Technologies | Senior AI Engineer [unconfirmed]
+- [ ] https://www.ycombinator.com/companies/kapa-ai/jobs/huRVu7n-research-engineer-applied-ai | kapa.ai | Research Engineer, Applied AI [unconfirmed]
