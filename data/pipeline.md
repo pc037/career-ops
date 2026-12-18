@@ -1779,3 +1779,5 @@
 - [ ] https://job-boards.greenhouse.io/turing/jobs/5232717004 | Turing | GenAI Engineer [unconfirmed batch mode]
 - [ ] https://job-boards.greenhouse.io/snorkelai/jobs/5544787004 | Snorkel AI | Head of Applied AI [unconfirmed batch mode]
 - [ ] https://job-boards.greenhouse.io/snorkelai/jobs/5419160004 | Snorkel AI | Staff Applied AI Engineer [unconfirmed batch mode]
+- [ ] https://boards.greenhouse.io/offerfit/jobs/4482259005 | OfferFit | Senior AI Solutions Architect, Reinforcement Learning [unconfirmed web mode]
+- [ ] https://job-boards.greenhouse.io/fireworksai/jobs/4000241009 | Fireworks AI | Forward Deployed Engineer [unconfirmed web mode]
